@@ -11,6 +11,9 @@ In this reprository, interetsting papers in EAU are collected to show the develo
 - A Survey on 3D Egocentric Human Pose Estimation **(CVPRW 2024)** [[Paper]](https://openaccess.thecvf.com/content/CVPR2024W/Rhobin/html/Azam_A_Survey_on_3D_Egocentric_Human_Pose_Estimation_CVPRW_2024_paper.html)
 - An Outlook into the Future of Egocentric Vision **(IJCV 2024)** [[Paper]](https://link.springer.com/article/10.1007/s11263-024-02095-7) [[Citations]](https://scholar.google.com/scholar?cites=15098752443409016265&as_sdt=2005&sciodt=0,5&hl=en)
  
+### 2026
+- GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents **(ACL 2026)** [[Paper]](https://arxiv.org/abs/2603.24329) [[Project]](https://hats-ict.github.io/gameplayqa/) [[Code]](https://github.com/HATS-ICT/GameplayQA)
+
 ### 2025
 - VCR: Learning Predictive Visuomotor Coordination **(ArXiv 2025)** [[Paper]](https://arxiv.org/abs/2503.23300)
 - EgoTwin: Dreaming Body and View in First Person **(ArXiv 2025)** [[Paper]](https://arxiv.org/abs/2508.13013)
